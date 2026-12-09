@@ -1,0 +1,163 @@
+{
+  "acts": [
+    "The problem",
+    "The idea",
+    "The product",
+    "The evidence",
+    "The point"
+  ],
+  "scenes": [
+    {
+      "id": "rules",
+      "act": 0,
+      "nav": "The rules existed",
+      "title": "The rules existed. But knowing them was another story.",
+      "seconds": 60,
+      "say": "This is Carbon IQ, a concept I came up with and built at IBM Ireland. Nobody assigned it to me. To explain why it exists, I need to start with Carbon. Carbon is IBM’s open-source design system: components, tokens, patterns and accessibility guidance. It’s genuinely excellent. The rules existed. But knowing which rule applies to the screen in front of you, right now, is another story."
+    },
+    {
+      "id": "people",
+      "act": 0,
+      "nav": "The people",
+      "title": "The people behind the system",
+      "seconds": 50,
+      "say": "Each dot is a person. This is conceptual, not data. Everyone who works with Carbon starts from a different place: some have lived in it for years, some are new, some come from software or content and learn design as they go. When people aren’t sure, the questions flow towards a few experienced people. That works for one question. It doesn’t scale."
+    },
+    {
+      "id": "questions",
+      "act": 0,
+      "nav": "The questions",
+      "title": "The questions were already being asked.",
+      "seconds": 60,
+      "say": "I noticed this in everyday work: people asking each other for Carbon help in chat. What you’re seeing is a reconstruction, not real messages, but the shape will be familiar. Where’s the guidance for this component? Is there a pattern for this? Which token do I use? {CONFIRM: once the real Slack excerpts are analysed, describe the sample here.}"
+    },
+    {
+      "id": "patterns",
+      "act": 0,
+      "nav": "The patterns",
+      "title": "From questions to opportunities",
+      "seconds": 50,
+      "say": "When you sort questions like these, they aren’t all the same kind. Some are about finding a page. Others are about interpreting guidance, choosing between components, or wanting someone to check before sharing. That second group is where documentation alone doesn’t help, because the answer depends on the screen. And when she does ask, in the docs, in Slack or in an AI assistant, her question travels but her design doesn’t, so the answer she gets back is generic."
+    },
+    {
+      "id": "reframe",
+      "act": 1,
+      "nav": "A different question",
+      "title": "A different question",
+      "seconds": 45,
+      "say": "Then I caught myself. Bringing guidance to the screen makes fixing faster, but that only fixes one screen. So I changed the question: how can we help designers understand and apply Carbon independently?"
+    },
+    {
+      "id": "who",
+      "act": 1,
+      "nav": "Who it’s for",
+      "title": "Who it’s for",
+      "seconds": 60,
+      "say": "That made me ask who actually needs that. I kept seeing three kinds of people. Curious learners, who read the docs and find their way anyway. People who just want the work done and aren’t looking to learn. And people in between, who want to learn, but the effort wins: the docs are in another tab, Slack takes time to reply, and IBM Bob takes setup. That’s who I designed for. I can’t make anyone learn. I can only make it easier, at the right moment. So the people in the middle get nudged to learn while they work, with the why in one line, inside Figma. The people who are just shipping still get the fix, so their work still meets Carbon. And when you add that up, fewer questions and reviews land on senior designers, and the work moves a bit faster."
+    },
+    {
+      "id": "direction",
+      "act": 1,
+      "nav": "Choosing a direction",
+      "title": "Choosing the right kind of intelligence",
+      "seconds": 75,
+      "say": "That question rules some products out. Looking back at the strategy, there were four ways to go. A documentation assistant answers well, but only what you know to ask. A rule checker is fast, but it flags without teaching. An autonomous fixer makes the best demo and teaches nothing. A context-aware mentor is the hardest to build, but it’s the only one that helps with this screen and the next. {CONFIRM: if you sketched these at the time, say 'I explored four directions' instead of 'looking back'.}"
+    },
+    {
+      "id": "options",
+      "act": 1,
+      "nav": "Two ways to build it",
+      "title": "A separate tool, or inside Figma?",
+      "seconds": 50,
+      "say": "My first idea was a separate tool: you’d export a screenshot or paste a link, and get a report back. But that brings back the exact friction I was trying to remove. She leaves her work, the tool sees pixels instead of layers, and the answer comes back somewhere else. So I moved it inside Figma, as a plugin that reads the real design and puts each finding on the layer it’s about."
+    },
+    {
+      "id": "meet",
+      "act": 2,
+      "nav": "Meet Carbon IQ",
+      "title": "Meet Carbon IQ.",
+      "seconds": 30,
+      "say": "So this is Carbon IQ. Design expertise, without the dependency. It sits next to the design, finds issues in context, explains the Carbon guidance behind each one, and leaves the decision with the designer."
+    },
+    {
+      "id": "try",
+      "act": 2,
+      "nav": "Try Carbon IQ",
+      "title": "Try Carbon IQ.",
+      "seconds": 180,
+      "say": "Let me show you. This is a simulation I built for the portfolio, so it’s scripted, but it behaves the way the tool is designed to. I select the frame and start a review. It checks contrast, tokens, spacing, components and content, and comes back with five findings, each labelled by severity and by whether it was measured or is a suggestion. If I open the helper text: it measures about 2.3 to 1, and small text needs 4.5. It tells me why that matters, shows the guidance and its source, and lets me compare before and after. I apply it, and the canvas updates and is rechecked. The toggle is a suggestion, not a rule, so I could reject it if that setting really took effect immediately. I’m making the decisions, and I can see why."
+    },
+    {
+      "id": "build",
+      "act": 2,
+      "nav": "Building the tool",
+      "title": "From design concept to working tool",
+      "seconds": 75,
+      "say": "The simulation is for the portfolio. The original is a working tool I built with IBM Bob, IBM’s AI development partner. I turned Carbon’s public guidance into structured rules, wrote the plans and prompts, and Bob wrote much of the code, which I reviewed and iterated on. It runs as a Figma plugin, so the guidance shows up next to the design itself. So I didn’t just design screens. I worked out how the product could actually function."
+    },
+    {
+      "id": "connect",
+      "act": 2,
+      "nav": "Connecting to Figma",
+      "title": "No screenshots. No retelling.",
+      "seconds": 80,
+      "say": "Another important part of the development process was figuring out how to connect Carbon IQ with Figma, because the entire value proposition depends on bringing guidance closer to the designer’s actual work. If the designer still needs to take screenshots, manually describe every component and explain the entire interface to another tool, then we’re introducing some of the same friction we’re trying to remove. So I explored how the working tool could connect with Figma and access relevant design context. The important thing for me was understanding what information could be made available from Figma, how the tool could use that information, and how the resulting findings could be communicated back to the designer. I also had to think about the limitations of that information. A design file can tell us a lot about the visual structure of an interface, but it doesn’t necessarily tell us everything about the intended behaviour or the business requirements behind it. And that distinction influenced how I approached the recommendations. I didn’t want the tool to assume that having access to a design file meant it understood every decision within that file. This was a particularly interesting technical learning experience, because I was moving beyond designing interfaces and beginning to understand how different systems communicate with each other."
+    },
+    {
+      "id": "boundary",
+      "act": 2,
+      "nav": "Where AI stops",
+      "title": "Where should AI stop?",
+      "seconds": 60,
+      "say": "The most important design decision was where the AI should stop. Anything with one right answer, like a contrast ratio or a token value, should be calculated, not guessed. Anything that depends on context, like whether a toggle fits, can use AI, but it has to say it’s a suggestion and show its reasoning. When it can’t know, it asks. That’s why the findings in the demo are labelled the way they are."
+    },
+    {
+      "id": "guide",
+      "act": 2,
+      "nav": "The guidance",
+      "title": "The guidance behind the checks",
+      "seconds": 30,
+      "say": "Behind the checks is Carbon’s own guidance. I wrote these summaries of the public guidance, covering anatomy, spacing, colour, accessibility and component choice, so the rules aren’t a black box. They’re my summaries, with links to the official pages."
+    },
+    {
+      "id": "hands",
+      "act": 3,
+      "nav": "In people’s hands",
+      "title": "Putting it in people’s hands",
+      "seconds": 60,
+      "say": "Then I put it in front of people. I presented it at an IBM design playback to a packed room of designers, product managers and engineers. Each dot here is one person, drawn approximately. Early-career designers kept coming back to learning while fixing, and someone described checking work privately as feeling empowered, not scared. People who tried it estimated they reached Carbon standard about 40% faster, but that’s self-reported, so I treat it as a hypothesis. I also shared it with interns across software, design and OMS. {CONFIRM: how many.} What I heard most was that it was useful, and much less effort than setting up IBM Bob. That’s encouraging, but it’s informal feedback, not a study."
+    },
+    {
+      "id": "useful",
+      "act": 3,
+      "nav": "Useful vs effective",
+      "title": "People found it useful. But did they learn anything?",
+      "seconds": 40,
+      "say": "Which raises the uncomfortable question. People found it useful. But did they learn anything? Useful is the easy part. The whole point of Carbon IQ is that people need it less over time, and I haven’t shown that yet."
+    },
+    {
+      "id": "experiment",
+      "act": 3,
+      "nav": "First results",
+      "title": "First results",
+      "seconds": 90,
+      "say": "So I ran it. 25 designers in two groups: group A, 15 mostly junior designers, and group B, 10 mid to senior designers. Each person learned one principle with Carbon IQ and one with IBM Bob, then the groups swapped. After the first week, I asked who wanted to put Carbon IQ in their workflow. In group A, 9 of 15 said yes. In group B, 2 of 10. My first reading is that it fits the people who are still learning Carbon, the willing but put off. Experienced designers already know most of the answers, so a reviewer in the panel adds less for them. But wanting a tool isn’t the same as learning from it. The follow-up, a week later without AI, is what tests that. And with 25 people in groups of different seniority, I report these as counts, not as statistics."
+    },
+    {
+      "id": "reflect",
+      "act": 4,
+      "nav": "Looking back",
+      "title": "Looking back",
+      "seconds": 75,
+      "say": "Looking back at this project, what I’m particularly proud of is that I was able to take an observation within a complex enterprise environment and develop it into an original, working product concept. I identified an opportunity, explored different product directions, defined the experience, used AI-assisted development to build a working tool, explored its integration with Figma, presented it within IBM, and gathered early feedback from people across different disciplines. But beyond the actual product, I think this project changed how I approach designing with AI. At the beginning, I thought I was designing a tool to help people make fewer mistakes. But the more I worked on it, the more I realised that the bigger opportunity was helping people develop confidence and judgment. And that’s also why I find AI design particularly interesting. We spend so much time asking what AI can do for people. I think we should also ask what AI can help people become capable of doing themselves. Because I don’t necessarily think the most successful AI product is always the one that people use the most. In certain situations, success might actually mean that people become less dependent on it. So, for me, the next milestone isn’t getting Carbon IQ to fix more mistakes. It’s finding out whether designers need it less as they learn more."
+    },
+    {
+      "id": "close",
+      "act": 4,
+      "nav": "Better designers",
+      "title": "Better designs today. Better designers tomorrow.",
+      "seconds": 40,
+      "say": "What this project taught me is that the hardest design work in an AI product is deciding what the tool shouldn’t do: when to explain, when to act, when to step back. So the next milestone isn’t getting Carbon IQ to fix more mistakes. It’s finding out whether designers need it less as they learn more."
+    }
+  ]
+}

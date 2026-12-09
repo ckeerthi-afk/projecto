@@ -1,0 +1,59 @@
+{
+  "disclaimer": "An original educational summary based on public Carbon Design System and WCAG guidance. Not an official IBM document. Always check the linked sources for the current guidance.",
+  "sheets": [
+    { "id": "anatomy", "n": "01", "title": "Component anatomy", "kicker": "Button",
+      "lede": "Every Carbon component is built from named parts with defined rules. Knowing the parts makes the rules easier to apply.",
+      "facts": [
+        ["Label", "Left-aligned text that says what the button does. Use a clear action, such as \"Create project\", not \"Click here\"."],
+        ["Icon", "Optional, 16px, placed to the right of the label."],
+        ["Container", "Square corners. Sizes include small (32px), medium (40px), large (48px) and extra large (64px) in height."],
+        ["Emphasis", "Primary, secondary, tertiary, ghost and danger. Use one primary button for the main action in a view."]
+      ],
+      "sources": [["Carbon: Button usage", "https://carbondesignsystem.com/components/button/usage/"], ["Carbon: Button style", "https://carbondesignsystem.com/components/button/style/"]] },
+    { "id": "spacing", "n": "02", "title": "Spacing and tokens", "kicker": "Spacing scale",
+      "lede": "Carbon spacing comes from one scale. Using tokens instead of hand-picked values keeps layouts consistent and easy to maintain.",
+      "facts": [
+        ["The scale", "$spacing-01 to $spacing-13: 2, 4, 8, 12, 16, 24, 32, 40, 48, 64, 80, 96 and 160px."],
+        ["Small steps", "2 to 16px for the space inside and between closely related elements."],
+        ["Large steps", "24px and up for separating groups and sections."],
+        ["Grid", "The 2x Grid uses 4 columns on small screens, 8 on medium and 16 on large and above."]
+      ],
+      "sources": [["Carbon: Spacing", "https://carbondesignsystem.com/elements/spacing/overview/"], ["Carbon: 2x Grid", "https://carbondesignsystem.com/elements/2x-grid/overview/"]] },
+    { "id": "color", "n": "03", "title": "Colour and contrast", "kicker": "Colour tokens",
+      "lede": "Carbon colours are applied through tokens with a role, not raw hex values. Tokens keep meaning and contrast intact across themes.",
+      "facts": [
+        ["Role, not value", "$button-primary is Blue 60 (#0f62fe) in the White theme. Use the token, never a similar-looking hex."],
+        ["Text tokens", "$text-primary is Gray 100 (#161616), $text-secondary Gray 70 (#525252) and $text-helper Gray 60 (#6f6f6f) in the White theme."],
+        ["Themes", "White, Gray 10, Gray 90 and Gray 100. The same token resolves to a different value in each theme."],
+        ["Contrast", "Small text needs at least 4.5:1 against its background. Large text and meaningful UI graphics need at least 3:1."]
+      ],
+      "sources": [["Carbon: Colour tokens", "https://carbondesignsystem.com/elements/color/tokens/"], ["WCAG 2.1: Contrast (minimum)", "https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html"]] },
+    { "id": "access", "n": "04", "title": "Accessibility", "kicker": "WCAG 2.1 AA",
+      "lede": "Carbon components are designed to support WCAG AA, but the way they are combined on a screen can still break accessibility.",
+      "facts": [
+        ["Contrast", "4.5:1 for small text, 3:1 for large text and for UI components and graphics."],
+        ["Not colour alone", "Show errors and states with text or an icon as well as colour."],
+        ["Visible focus", "Every interactive element needs a visible focus indicator. Carbon uses the $focus token."],
+        ["Labels", "Form fields need a visible label. Placeholder text disappears and is not a label."]
+      ],
+      "sources": [["Carbon: Accessibility", "https://carbondesignsystem.com/guidelines/accessibility/overview/"], ["WCAG 2.1 quick reference", "https://www.w3.org/WAI/WCAG21/quickref/"]] },
+    { "id": "choice", "n": "05", "title": "Component selection", "kicker": "Choosing the right control",
+      "lede": "Many Carbon questions are not about how a component looks, but which one fits. The answer depends on context.",
+      "facts": [
+        ["Toggle or checkbox", "A toggle changes a setting immediately. A checkbox is used when the choice is submitted later, for example with a form."],
+        ["Radio or dropdown", "Radio buttons suit a short list where every option should stay visible. A dropdown suits longer lists or tight space."],
+        ["Primary or secondary", "One primary button for the main action. Other actions use secondary, tertiary or ghost buttons."],
+        ["Notification", "Inline notifications for messages about a specific task. Toasts for brief, system-level updates."]
+      ],
+      "sources": [["Carbon: Toggle usage", "https://carbondesignsystem.com/components/toggle/usage/"], ["Carbon: Checkbox usage", "https://carbondesignsystem.com/components/checkbox/usage/"], ["Carbon: Radio button usage", "https://carbondesignsystem.com/components/radio-button/usage/"]] },
+    { "id": "consistency", "n": "06", "title": "Design-system consistency", "kicker": "Tokens and components",
+      "lede": "Consistency comes from reusing the system rather than recreating it. Small one-off values add up to an inconsistent product.",
+      "facts": [
+        ["Use components", "Start from Carbon components in the library instead of drawing look-alikes."],
+        ["Use tokens", "Colour, type and spacing tokens instead of raw values, so themes and updates apply everywhere."],
+        ["Type sets", "IBM Plex Sans with Carbon type tokens, for example $body-01 (14/20) and $heading-04 (28/36)."],
+        ["Exceptions on purpose", "When something must differ, make it a deliberate, documented decision rather than an accident."]
+      ],
+      "sources": [["Carbon: Typography", "https://carbondesignsystem.com/elements/typography/type-sets/"], ["Carbon: Design tokens", "https://carbondesignsystem.com/elements/themes/overview/"]] }
+  ]
+}
